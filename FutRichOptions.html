@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+body {
+	 margin: 0;
+   font-family: UltimateTeamCondensed,sans-serif;
+	 -webkit-font-smoothing: antialiased;
+	 -moz-osx-font-smoothing: grayscale;
+	 background-color: #161418;
+	 color: #eee;
+	 user-select: none;
+}
+
+ .nft {
+	 user-select: none;
+   margin-top: 1%;
+   margin-right: 1%;
+	 border: 1px solid #fff 22;
+	 background-color: #282c34;
+	 background: linear-gradient(0deg, rgba(40, 44, 52, 1) 0%, rgba(17, 0, 32, .5) 100%);
+	 box-shadow: 0 7px 20px 5px #000 88;
+	 border-radius: 0.7rem;
+	 backdrop-filter: blur(7px);
+	 -webkit-backdrop-filter: blur(7px);
+	 overflow: hidden;
+	 transition: 0.5s all;
+}
+ .nft hr {
+	 width: 100%;
+	 border: none;
+	 border-bottom: 1px solid #888 55;
+	 margin-top: 0;
+}
+ .nft ins {
+	 text-decoration: none;
+}
+ .nft .main {
+	 display: grid;
+	 flex-direction: column;
+   
+	 /*width: 90%;*/
+	 padding: 0.5rem;
+   /*margin-left: 2%;*/
+}
+ .nft .main .tokenImage {
+	 border-radius: 0.5rem;
+	 max-width: 100%;
+	 height: 250px;
+	 object-fit: cover;
+}
+ .nft .main .futrichDescription {
+	 margin: 0.5rem 0;
+	 color: white;
+}
+ .nft .main .tokenInfo {
+	 display: flex;
+	 justify-content: space-between;
+	 align-items: center;
+}
+ .nft .main .tokenInfo .price {
+	 display: flex;
+	 align-items: center;
+	 color: #fff700;
+	 font-weight: 700;
+}
+ .nft .main .tokenInfo .price ins {
+	 margin-left: -0.3rem;
+	 margin-right: 0.5rem;
+}
+ .nft .main .tokenInfo .duration {
+	 display: flex;
+	 align-items: center;
+	 color: #a89ec9;
+	 margin-right: 0.2rem;
+}
+ .nft .main .tokenInfo .duration ins {
+	 margin: 0.5rem;
+	 margin-bottom: 0.4rem;
+}
+ .nft .main .creator {
+	 display: flex;
+	 align-items: center;
+	 margin-top: 0.2rem;
+	 margin-bottom: -0.3rem;
+}
+ .nft .main .creator ins {
+	 color: #a89ec9;
+	 text-decoration: none;
+}
+ .nft .main .creator .wrapper {
+	 display: flex;
+	 align-items: center;
+	 border: 1px solid #fff 22;
+	 padding: 0.3rem;
+	 margin: 0;
+	 margin-right: 0.5rem;
+	 border-radius: 100%;
+	 box-shadow: inset 0 0 0 4px #000 aa;
+}
+ .nft .main .creator .wrapper img {
+	 border-radius: 100%;
+	 border: 1px solid #fff 22;
+	 width: 2rem;
+	 height: 2rem;
+	 object-fit: cover;
+	 margin: 0;
+}
+ .nft ::before {
+	 position: fixed;
+	 content: "";
+	 box-shadow: 0 0 100px 40px #fff 8;
+	 top: -10%;
+	 left: -100%;
+	 transform: rotate(-45deg);
+	 height: 60rem;
+	 transition: 0.7s all;
+}
+ .nft:hover {
+	 border: 1px solid #fff 44;
+	 box-shadow: 0 7px 50px 10px #000 aa;
+	 transform: scale(1.01);
+	 filter: brightness(1.2);
+}
+ .nft:hover ::before {
+	 filter: brightness(0.5);
+	 top: -100%;
+	 left: 200%;
+}
+ .bg {
+	 position: fixed;
+	 top: 50%;
+	 left: 50%;
+	 transform: translate(-50%, -50%);
+}
+ .bg h1 {
+	 font-size: 20rem;
+	 filter: opacity(0.5);
+}
+ 
+.nft::placeholder{
+  text-align: center;
+  color: #787878;
+}
+.roundedBtn {
+	 font-family: "Quicksand", sans-serif;
+	 display: block;
+	 padding: 15px 35px;
+	 border: 2px solid #fff700;
+	 background: #fff0;
+	 border-radius: 30px;
+	 font-size: 1em;
+	 font-weight: 500;
+	 color: #fff700;
+	 transition: 0.3s ease-in-out;
+}
+ .roundedBtn:hover {
+	 background: #fff700;
+	 color: #000;
+	 cursor: pointer;
+}
+
+    </style>
+    
+</head>
+<body>
+  <div style="display: grid;grid-template-columns: 0.5fr 1fr;">
+      <div class="nft">
+          <div class="main">
+            <h2 style="text-align: center;">Shortcuts</h2>
+              <p class="futrichDescription" style="text-align: center;"> Customize your shortcuts. Press one single key for all your needs. </p>
+              <div style="height: 100%;width: 100%;display: grid;">
+                
+                <div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Search </span> <input type="text" class="SearchInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div>
+                 <div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Min bid (+) </span> <input type="text" class="MinBidPlusInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Min bid (-) </span> <input type="text" class="MinBidMinusInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Max bid (+) </span> <input type="text" class="MaxBidPlusInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Max bid (-) </span> <input type="text" class="MaxBidMinusInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Buy Now Min (+) </span> <input type="text" class="BuyNowMinPlusInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Buy Now Min (-) </span> <input type="text" class="BuyNowMinMinusInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Buy Now Max (+) </span> <input type="text" class="BuyNowMaxPlusInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Buy Now Min (-) </span> <input type="text" class="BuyNowMaxMinusInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Buy Now </span> <input type="text" class="BuyNowInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div><div style="display: grid;padding-top: 3%;grid-template-columns: 10fr 4fr;"> 
+                    <span style="align-self: center;padding-left: 5%;"> Make Bid </span> <input type="text" class="MakeBidInput" name="inputTextOptions" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div>
+            </div>
+            </div>
+          </div>
+          <div style="display: grid;grid-template-columns: 1fr 1fr;">
+          <div class="nft">
+            <div class="main" style="display: grid;">
+              <h2 style="text-align: center;">
+                <span> Hotkeys </span>
+                <span style="color: #fff700;">Premium Features</span>
+              </h2>
+              <p class="futrichDescription" style="text-align: center;">This section shows the hotkeys of Premium features. You can use these features in the free trial or by purchasing Futrich Premium. With the latest versions, Show Auto Sniper Bot and Emergency Exit have become buttons available directly on the transfer market page, you can still use these hotkeys for convenience.</p>
+              <div class="tokenInfo">
+                <div class="price">
+                  <p>Show Auto Sniper Bot</p>
+                </div>
+                <div class="duration">
+                  <input class="AutoSniperBotKey" name="inputTextOptions" type="text" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div>
+              </div>
+              <div class="tokenInfo">
+                <div class="price">
+                  <p>Emergency Exit</p>
+                </div>
+                <div class="duration">
+                  <input class="EmergencyExit" name="inputTextOptions" type="text" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div>
+              </div>
+              <div class="tokenInfo">
+                <div class="price">
+                  <p> Manual Snipe </p> 
+                </div>
+                <div class="duration">
+                  <input class="ManualSnipeKey" name="inputTextOptions" type="text" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                </div>
+              </div>
+              <div class="tokenInfo" style="margin-top: 5%;overflow: auto;">
+                <div class="price">
+                  <p> Sell </p> 
+                </div>
+                <div class="duration">
+                  <input class="SellInputKey" name="inputTextOptions" type="text" style="height: 2em;width: 9em;text-align: center;" placeholder="unassigned" readonly="">
+                  <input class="SellStartPrice" name="sellInputStartPrice" type="text" style="height: 2em;width: 9em;text-align: center;" placeholder="Start Price">
+                  <input class="SellBuyNowPrice" name="sellBuyNowPrice" type="text" style="height: 2em;width: 9em;text-align: center;" placeholder="Buy Now Price">
+                </div>
+              </div>
+              <div style="bottom: 0;position: fixed;justify-self: center;">
+                <p class="futrichDescription" style="text-align: center;">Do not minimize or change window when start sniping.</p>
+              </div>
+              
+            </div>
+          </div>
+          <div class="nft">
+            <div class="main" style="display: grid;">
+              <h2 style="text-align: center;">
+                <span> Futrich Referral | </span>
+                <span style="color: #fff700;"> Get your gifts!</span>
+              </h2>
+              <h2 style="text-align: center;margin-top: auto;">①</h2>
+              <span class="futrichDescription" style="text-align: center;color: #fff700;">
+                <a href="https://futrich.com/referral/" class="description joinLink" style="text-align: center;color: #fff700;" target="_blank">Send your referral link</a> 
+                <span class="futrichDescription" style="text-align: center;color: white;"> to your friends</span>
+              </span>
+              <span class="futrichDescription" style="text-align: center;color: white;">Your friend receives 
+                <span class="futrichDescription" style="text-align: center;color: #fff700;">amazing discounts</span> 
+              </span>
+              <span class="futrichDescription" style="text-align: center;color: #fff700;">You get 15 days of Premium free
+                <span class="futrichDescription" style="text-align: center;color: white;">for each month purchased!</span> 
+              </span>
+              
+              <h2 style="text-align: center;margin-top: auto;">②</h2>
+              <span class="futrichDescription" style="text-align: center;color: #fff700;">Rate 5 star <a href="https://chrome.google.com/webstore/detail/futrich-sniper-bot/albfhllpljifkmplbcmmfppfcfdlpdcf" target="_blank" style="color: #fff700;">on Chrome</a> ⭐⭐⭐⭐⭐
+                <span class="futrichDescription" style="text-align: center;color: white;">| You get 7 days of Premium free</span>
+              </span>
+              <span class="futrichDescription" style="text-align: center;color: white;">Send a screenshot proof on <a href="https://www.instagram.com/futrichextension/" target="_blank" style="color: #fff700;">Instagram</a> get your rewards</span>
+
+              <h2 style="text-align: center;margin-top: auto;">③</h2>
+              <span class="futrichDescription" style="text-align: center;color: #fff700;">Send us your best snipes and profits on <a href="https://www.instagram.com/futrichextension/" target="_blank" style="color: #fff700;">Instagram</a></span>
+              <span class="futrichDescription" style="text-align: center;color: white;">Monthly winners of the contest will receive 15 days free</span>
+              <hr>
+            </div>
+
+          </div>
+          <div class="nft">
+            <div class="main">
+              <h2 style="text-align: center;">
+                <span> How to use |</span>
+                <span style="color: #fff700;">Tutorial and FAQ </span>
+              </h2>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/Q0xG0dFbZtk?si=lwYpsYEtSf5FERB0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" style="justify-self: center;"></iframe>              
+
+              <p class="futrichDescription" style="text-align: center;">Watch our tutorial available in <a href="https://www.youtube.com/watch?v=Q0xG0dFbZtk" target="_blank" style="color: #fff700;">English</a> and <a href="https://www.youtube.com/watch?v=I-TFZ5quAmA" target="_blank" style="color: #fff700;">Italian</a> on how to install and use Futrich.
+                You can also find the step-by-step written guide <a href="https://futrich.com/how-to-use/" target="_blank" style="color: #fff700;">on our website</a> .
+                If you have any questions about how to operate the bot, write to us on <a href="https://www.instagram.com/futrichextension/" target="_blank" style="color: #fff700;">Instagram</a> and we will help you.</p>
+              <hr>
+            </div>
+
+          </div>
+          <div class="nft">
+            <div class="main" style="display: grid;grid-template-rows: 0fr 0.5fr 1.5fr 0.5fr;">
+              <h2 style="text-align: center;">Get Futrich Premium </h2>
+              <p class="futrichDescription" style="text-align: center;">Become part of the richest community of the market!</p>
+              <div classs="divRoundedBtnGetPremium" style="text-align: -webkit-center;padding: 30px;">
+                <a class="roundedBtn" href='https://futrich.com/' target="_blank">Get Premium</a>
+              </div>
+              <div class="divPremiumStatus" style="padding: inherit;">
+                <p style="display: inline;">Premium status:</p>
+                <p style="display: inline; color: green" class="premiumStatusValue"> Active</p>
+                <p style="display: inline;color: #ff9900;float: right;" class="timeRemainingValue"> 20 days</p>
+                <p style="display: inline;float: right;">Time Remaining:</p>
+            </div>
+              <div class="tokenInfo" style="width: 101.32%;">
+                <div class="price" style="width: 100%;">
+                  <input class="inputKey" name="inputKey" type="text" style="height: 2em;width: 35.7em;text-align: center;border-style: solid;width: 99.36%;" placeholder="Insert your key here">
+                </div>
+                <div class="duration">
+                </div>
+              </div>
+              <button class="btn-standard submitKey" style="background-color: #fff700;">Unlock Premium</button>
+              <hr>
+            </div>
+          </div>
+        </div>
+        </div>
+</body>
+</html>

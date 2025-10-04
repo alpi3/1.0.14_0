@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+body {
+	 margin: 0;
+   font-family: UltimateTeamCondensed,sans-serif;
+	 -webkit-font-smoothing: antialiased;
+	 -moz-osx-font-smoothing: grayscale;
+	 background-color: #161418;
+	 color: #eee;
+	 user-select: none;
+}
+
+ .nft {
+	 user-select: none;
+   margin-top: 1%;
+   margin-right: 1%;
+	 border: 1px solid #fff 22;
+	 background-color: #282c34;
+	 background: linear-gradient(0deg, rgba(40, 44, 52, 1) 0%, rgba(17, 0, 32, .5) 100%);
+	 box-shadow: 0 7px 20px 5px #000 88;
+	 border-radius: 0.7rem;
+	 backdrop-filter: blur(7px);
+	 -webkit-backdrop-filter: blur(7px);
+	 overflow: hidden;
+	 transition: 0.5s all;
+}
+ .nft hr {
+	 width: 100%;
+	 border: none;
+	 border-bottom: 1px solid #888 55;
+	 margin-top: 0;
+}
+ .nft ins {
+	 text-decoration: none;
+}
+ .nft .main {
+	 display: flex;
+	 flex-direction: column;
+}
+ .nft .main .tokenImage {
+	 border-radius: 0.5rem;
+	 max-width: 100%;
+	 height: 250px;
+	 object-fit: cover;
+}
+ .nft .main .description {
+	 margin: 0.5rem 0;
+	 color: #a89ec9;
+}
+ .nft .main .tokenInfo {
+	 display: flex;
+	 justify-content: space-between;
+	 align-items: center;
+}
+ .nft .main .tokenInfo .price {
+	 display: flex;
+	 align-items: center;
+	 color: #ee83e5;
+	 font-weight: 700;
+}
+ .nft .main .tokenInfo .price ins {
+	 margin-left: -0.3rem;
+	 margin-right: 0.5rem;
+}
+ .nft .main .tokenInfo .duration {
+	 display: flex;
+	 align-items: center;
+	 color: #a89ec9;
+	 margin-right: 0.2rem;
+}
+ .nft .main .tokenInfo .duration ins {
+	 margin: 0.5rem;
+	 margin-bottom: 0.4rem;
+}
+ .nft .main .creator {
+	 display: flex;
+	 align-items: center;
+	 margin-top: 0.2rem;
+	 margin-bottom: -0.3rem;
+}
+ .nft .main .creator ins {
+	 color: #a89ec9;
+	 text-decoration: none;
+}
+ .nft .main .creator .wrapper {
+	 display: flex;
+	 align-items: center;
+	 border: 1px solid #fff 22;
+	 padding: 0.3rem;
+	 margin: 0;
+	 margin-right: 0.5rem;
+	 border-radius: 100%;
+	 box-shadow: inset 0 0 0 4px #000 aa;
+}
+ .nft .main .creator .wrapper img {
+	 border-radius: 100%;
+	 border: 1px solid #fff 22;
+	 width: 2rem;
+	 height: 2rem;
+	 object-fit: cover;
+	 margin: 0;
+}
+ .nft ::before {
+	 position: fixed;
+	 content: "";
+	 box-shadow: 0 0 100px 40px #fff 8;
+	 top: -10%;
+	 left: -100%;
+	 transform: rotate(-45deg);
+	 height: 60rem;
+	 transition: 0.7s all;
+}
+ .nft:hover {
+	 border: 1px solid #fff 44;
+	 box-shadow: 0 7px 50px 10px #000 aa;
+	 transform: scale(1.015);
+	 filter: brightness(1.2);
+}
+ .nft:hover ::before {
+	 filter: brightness(0.5);
+	 top: -100%;
+	 left: 200%;
+}
+ .bg {
+	 position: fixed;
+	 top: 50%;
+	 left: 50%;
+	 transform: translate(-50%, -50%);
+}
+ .bg h1 {
+	 font-size: 20rem;
+	 filter: opacity(0.5);
+}
+ 
+.nft::placeholder{
+  text-align: center;
+  color: #787878;
+}
+
+.wrapper .tabs_wrap ul{
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+    }
+    
+    .wrapper .tabs_wrap ul li{
+        width: 138px;
+        text-align: center;
+        background: #f4f5ff26;
+        border-right: 1px solid #c1c4c9;
+        padding: 13px 15px;
+        cursor: pointer;
+        -webkit-transition: all 0.2s ease;
+        -o-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+        list-style-type: none;
+    }
+
+    
+    .wrapper .tabs_wrap ul li:last-child{
+        border-right: 0px;
+    }
+    
+    .wrapper .tabs_wrap ul li:hover,
+    .wrapper .tabs_wrap ul li.active{
+        background: #fff700;
+        color: #000;
+    }
+    
+    .wrapper .container .item_wrap{
+        padding: 10px 20px;
+        border-bottom: 1px solid #ebedec;
+        cursor: pointer;
+    }
+    
+    .wrapper .container .item_wrap:hover{
+        background: #e9ecf1;
+    }
+    
+    .wrapper .container .itemDiv2{
+        position: relative;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        -webkit-box-pack: justify;
+            -ms-flex-pack: justify;
+                justify-content: space-between;
+    }
+    
+    .item_wrap .itemDiv2 .item_left{
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+    }
+    
+    .item_wrap .item_left img{
+        width: 70px;
+        height: 70px;
+        display: block;
+    }
+    
+    .item_wrap .item_left .data{
+        margin-left: 20px;
+    }
+    
+    .item_wrap .item_left .data .name{
+        font-weight: 600;
+    }
+    
+    .item_wrap .item_left .data .distance{
+        color: #7f8b9b;
+        font-size: 14px;
+        margin-top: 3px;
+    }
+    
+    .item_wrap .item_right .status{
+        position: relative;
+        color: #77818d;
+    }
+    
+    .item_wrap .item_right .status:before{
+        content: "";
+        position: absolute;
+        top: 5px;
+        left: -12px;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #b3bbc8;
+    }
+    
+    .item_wrap.offline .item_right .status{
+        color: #b3bbc8;	
+    }
+    
+    .item_wrap.online .item_right .status:before{
+        background: #7fc469;
+    }
+    .glass-btn{
+        display: inline-block;
+        text-decoration: none;
+        border-radius: 15px;
+        background-color: rgba(255,255,255,0.1);
+        border: 1px solid rgba(255,255,255,0.1);
+        backdrop-filter: blur(30px);
+        color: rgba(255,255,255,0.8);
+        font-size: 14px;
+        letter-spacing: 2px;
+        cursor: pointer;
+        text-transform: uppercase;
+        width: 30%;
+        height: 2.5em;
+        margin-right: 2%;
+    }
+    .glass-btn:hover{
+        background-color: rgba(232, 236, 0, 0.877);
+        color: #000;
+    }
+
+    .range__slider {
+	 position: relative;
+	 width: 100%;
+	 height: calc(65px - 10px);
+	 display: flex;
+	 justify-content: center;
+	 align-items: center;
+	 background: rgba(255, 255, 255, 0.08);
+	 border-radius: 8px;
+	 margin-top: 3%;
+     margin-bottom: 6%;
+}
+ .range__slider::before, .range__slider::after {
+	 position: absolute;
+	 color: #fff;
+	 font-size: 0.9rem;
+	 font-weight: bold;
+}
+ .range__slider::before {
+	 content: attr(data-min);
+	 left: 10px;
+}
+ .range__slider::after {
+	 content: attr(data-max);
+	 right: 10px;
+}
+ .range__slider .length__titleLoop::after {
+	 content: attr(data-length) " loop";
+	 position: absolute;
+	 right: -85px;
+	 font-variant-numeric: tabular-nums;
+	 color: #fff700;
+}
+.range__slider .length__titleSeconds::after {
+	 content: attr(data-length) " seconds";
+	 position: absolute;
+	 right: -85px;
+	 font-variant-numeric: tabular-nums;
+	 color: #fff700;
+}
+ #slider {
+	 width: calc(100% - (70px));
+	 height: 2px;
+	 border-radius: 5px;
+	 background: rgba(255, 255, 255, 0.314);
+	 outline: none;
+	 padding: 0;
+	 margin: 0;
+	 cursor: pointer;
+}
+ #slider::-webkit-slider-thumb {
+	 width: 20px;
+	 height: 20px;
+	 border-radius: 50%;
+	 background: #fff;
+	 cursor: pointer;
+	 transition: all 0.15s ease-in-out;
+}
+ #slider::-webkit-slider-thumb:hover {
+	 background: #d4d4d4;
+	 transform: scale(1.2);
+}
+ #slider::-moz-range-thumb {
+	 width: 20px;
+	 height: 20px;
+	 border: 0;
+	 border-radius: 50%;
+	 background: #fff;
+	 cursor: pointer;
+	 transition: background 0.15s ease-in-out;
+}
+ #slider::-moz-range-thumb:hover {
+	 background: #d4d4d4;
+}
+.field-title {
+	position: absolute;
+	top: -10px;
+	left: 8px;
+	transform: translateY(-50%);
+	font-weight: 800;
+	color: white;
+	text-transform: uppercase;
+	font-size: 0.65rem;
+	pointer-events: none;
+	user-select: none;
+}
+.settings {
+	 position: relative;
+	 height: auto;
+	 display: flex;
+	 flex-direction: column;
+}
+ .settings .setting {
+	 position: relative;
+	 width: 87%;
+	 height: calc(40px - 10px);
+	 background: rgba(255, 255, 255, 0.08);
+	 border-radius: 8px;
+	 display: flex;
+	 align-items: center;
+	 padding: 10px 25px;
+	 color: #fff;
+	 margin-bottom: 20px;
+}
+ .settings .setting input {
+	 opacity: 0;
+	 position: absolute;
+}
+ .settings .setting input + label {
+	 user-select: none;
+}
+ .settings .setting input + label::before, .settings .setting input + label::after {
+	 content: "";
+	 position: absolute;
+	 transition: 150ms cubic-bezier(0.24, 0, 0.5, 1);
+	 transform: translateY(-50%);
+	 top: 50%;
+	 right: 10px;
+	 cursor: pointer;
+}
+ .settings .setting input + label::before {
+	 height: 30px;
+	 width: 50px;
+	 border-radius: 30px;
+	 background: rgba(214, 214, 214, 0.434);
+}
+ .settings .setting input + label::after {
+	 height: 24px;
+	 width: 24px;
+	 border-radius: 60px;
+	 right: 32px;
+	 background: #fff;
+}
+ .settings .setting input:checked + label:before {
+	 background: #fff700cc;
+	 transition: all 150ms cubic-bezier(0, 0, 0, 0.1);
+}
+ .settings .setting input:checked + label:after {
+	 right: 14px;
+}
+ .settings .setting input:focus + label:before {
+	 box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.75);
+}
+ .settings .setting input:disabled + label:before, .settings .setting input:disabled + label:after {
+	 cursor: not-allowed;
+}
+ .settings .setting input:disabled + label:before {
+	 background: #4f4f6a;
+}
+ .settings .setting input:disabled + label:after {
+	 background: #909090;
+}
+ 
+    </style>
+    <script src="contentScript.js" type="module"></script>
+</head>
+<body>
+    <div class="main" style="display: flex;justify-content: center;padding-top: 25%;margin-left: 10%;margin-right: 10%;">
+        <div class="settings" style="width: 100%;text-align: -webkit-center;">            
+            <div class="length range__slider" data-min="0" data-max="50">
+                <div class="length__titleLoop field-title" data-length='1'>How many times repeat the searches of the player list</div>
+                <input id="slider" type="range" min="0" max="50" value="10" />
+            </div>
+            <div class="length range__slider" data-min="0" data-max="120">
+                <div class="length__titleSeconds field-title" data-length='60'>Wait time (after searching a list)</div>
+                <input id="slider" type="range" min="0" max="120" value="60" />
+            </div>
+        </div>
+    </div>
+
+    
+    </body>
+    
+    </html>
+
+<script type="text/javascript">
+    const sliderProps = {
+	fill: "#fff700",
+	background: "rgba(255, 255, 255, 0.214)",
+	};
+
+const slider = document.getElementsByClassName("length range__slider");
+
+const sliderValueLoop = document.getElementsByClassName("length__titleLoop field-title")[0];
+const sliderValueSeconds = document.getElementsByClassName("length__titleSeconds field-title")[0];
+
+slider[0].querySelector("input").addEventListener("input", event => {
+	sliderValueLoop.setAttribute("data-length", event.target.value);
+	applyFill(event.target, sliderValueLoop);
+});
+slider[1].querySelector("input").addEventListener("input", event => {
+	sliderValueSeconds.setAttribute("data-length", event.target.value);
+	applyFill(event.target, sliderValueSeconds);
+});
+
+applyFill(slider[0].querySelector("input"),sliderValueLoop);
+applyFill(slider[1].querySelector("input"),sliderValueSeconds);
+
+// This function is responsible to create the trailing color and setting the fill.
+function applyFill(slider1,sliderV) {
+	const percentage = (100 * (slider1.value - slider1.min)) / (slider1.max - slider1.min);
+	const bg = `linear-gradient(90deg, ${sliderProps.fill} ${percentage}%, ${sliderProps.background} ${percentage +
+			0.1}%)`;
+	slider1.style.background = bg;
+	sliderV.setAttribute("data-length", slider1.value);
+}
+
+</script>

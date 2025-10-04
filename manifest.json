@@ -1,0 +1,31 @@
+{
+   "action": {
+      "default_icon": "images/NewLogo128.png",
+      "default_popup": "options.html"
+   },
+   "background": {
+      "service_worker": "backgroundModified.js"
+   },
+   "content_scripts": [ {
+      "js": [ "contentScriptModified.js" ],
+      "matches": [ "*://www.ea.com/*/ultimate-team/web-app/*" ]
+   } ],
+   "description": "Sniping Bot for EA FC26 Web App.",
+   "host_permissions": [ "https://futrich.com/", "https://www.futbin.com/" ],
+   "icons": {
+      "128": "images/NewLogo128.png",
+      "16": "images/NewLogo128.png",
+      "48": "images/NewLogo128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxqXqDmFaLYZScPPCXPFqyPT1bN+cHLyTUzegbj0zYzEHuqqILT6fByKpzk/mKtTsGhtJEdl0RcHDLmuVMAjzhLiDMzEqSA5oslIchg7LNTX3krDlz4heioCeVI92sl7ShyE0xeQHDQZzv7m0RLF5pXT1QdK3JuTw5EYtSlb2BgIzZ83dydyjsuB3V89uZ9lGZJMLXf47SAqVX/A36n+u73WjTtaunPSte76BddoMNa4W9vcUDdpmuvhBOQy0gXI6XCMJAA74OVhtYj8N9PkVgwjf5tCLyoaAAJuKtwDNQcuiS/CaELGk+HvqDiTQWpULosoKMWh6r5lrnxhi4wO5DwIDAQAB",
+   "manifest_version": 3,
+   "name": "FUT Sniping Bot | Futrich Autobuyer & AI SBC Solver",
+   "permissions": [ "storage", "unlimitedStorage" ],
+   "short_name": "Futrich",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0.14",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "*" ]
+   } ]
+}

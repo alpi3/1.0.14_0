@@ -1,0 +1,410 @@
+.section {
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  height: auto;
+  /*max-height:600px;*/
+
+  position: relative;
+  height: auto;
+  width: 100%;
+  overflow: visible;
+  box-sizing: border-box;
+  background-color: #1f7bd7;
+  color: #f8eede;
+
+  border: 1px solid;
+  padding: 1em;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.content {
+  padding: 0 1px;
+  display: none;
+  overflow: hidden;
+}
+
+.divFilters {
+  /* border: 1px solid; */
+  height: 30px;
+  display: flex;
+}
+body {
+  width: 350px;
+  background-color: #222a32;
+}
+
+.bidPriceContainer {
+  align-items: flex-end;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  overflow: hidden;
+  width: 100%;
+}
+
+.bidPriceContent {
+  box-sizing: border-box;
+  color: #ffffff;
+  font-family: sans-serif;
+  width: inherit;
+}
+
+.divCentered {
+  width: 100%;
+  text-align: center;
+  padding-bottom: 5px;
+}
+
+.row {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #222a32;
+  text-align: center;
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
+.row .classSpan {
+  position: relative;
+  display: inline-block;
+  margin: 20px 10px;
+}
+.balloon {
+  display: inline-block;
+  width: 215px;
+  padding: 13px 0 10px 15px;
+  font-family: "Open Sans", sans;
+  font-weight: 400;
+  color: #00ffb8;
+  background: #33353c;
+  border: 0;
+  border-radius: 3px;
+  outline: 0;
+  text-indent: 70px;
+  transition: all 0.3s ease-in-out;
+}
+.balloon::-webkit-input-placeholder {
+  color: #efefef;
+  text-indent: 0;
+  font-weight: 300;
+}
+.balloon + label {
+  display: inline-block;
+  position: absolute;
+  top: 8px;
+  left: 0;
+  bottom: 8px;
+  padding: 6px 15px;
+  color: #fff700;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 rgba(19, 74, 70, 0);
+  transition: all 0.3s ease-in-out;
+  border-radius: 3px;
+  background: rgba(122, 184, 147, 0);
+}
+.balloon + label:after {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 0;
+  top: 100%;
+  left: 50%;
+  margin-left: -3px;
+  border-left: 3px solid transparent;
+  border-right: 3px solid transparent;
+  border-top: 3px solid rgba(122, 184, 147, 0);
+  transition: all 0.3s ease-in-out;
+}
+.balloon:focus,
+.balloon:active {
+  color: #00ffb8;
+  text-indent: 0;
+  background: #33353c;
+}
+.balloon:focus::-webkit-input-placeholder,
+.balloon:active::-webkit-input-placeholder {
+  color: #aaa;
+}
+.balloon:focus + label,
+.balloon:active + label {
+  color: #33353c;
+  text-shadow: 0 1px 0 rgba(19, 74, 70, 0.4);
+  background: #fff700;
+  transform: translateY(-40px);
+}
+.balloon:focus + label:after,
+.balloon:active + label:after {
+  border-top: 4px solid rgba(122, 184, 147, 1);
+}
+
+.box {
+  padding: 2em;
+}
+.itemDiv2 {
+  margin-bottom: 2em;
+}
+
+.toggle-pill-color input[type="checkbox"] {
+  display: none;
+}
+.toggle-pill-color input[type="checkbox"] + label {
+  display: block;
+  position: relative;
+  width: 3em;
+  height: 1.6em;
+  margin-top: -5px;
+  margin-bottom: 11px;
+  border-radius: 1em;
+  background: #e84d4d;
+  box-shadow: inset 0px 0px 5px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  -webkit-transition: background 0.1s ease-in-out;
+  transition: background 0.1s ease-in-out;
+}
+
+.toggle-pill-color input[type="checkbox"] + label:before {
+  content: "";
+  display: block;
+  width: 1.2em;
+  height: 1.2em;
+  border-radius: 1em;
+  background: #fff;
+  box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  left: 0.2em;
+  top: 0.2em;
+  -webkit-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+.toggle-pill-color input[type="checkbox"]:checked + label {
+  background: #47cf73;
+}
+.toggle-pill-color input[type="checkbox"]:checked + label:before {
+  box-shadow: -2px 0px 5px rgba(0, 0, 0, 0.2);
+  left: 1.6em;
+}
+
+.wrapper .tabs_wrap ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  list-style-type: none;
+  padding-inline-start: 0;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.wrapper .tabs_wrap ul li {
+  width: 135px;
+  text-align: center;
+  background: #f4f5ff26;
+  border-right: 1px solid #c1c4c9;
+  padding: 13px 15px;
+  cursor: pointer;
+  -webkit-transition: all 0.2s ease;
+  -o-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+}
+
+.wrapper .tabs_wrap ul li:last-child {
+  border-right: 0px;
+}
+
+.wrapper .tabs_wrap ul li:hover,
+.wrapper .tabs_wrap ul li.active {
+  background: #fff700;
+  color: #000;
+}
+
+.wrapper .container .item_wrap {
+  padding: 10px 20px;
+  border-bottom: 1px solid #ebedec;
+  cursor: pointer;
+}
+
+.wrapper .container .item_wrap:hover {
+  background: #e9ecf1;
+}
+
+.wrapper .container .itemDiv2 {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+}
+
+.item_wrap .itemDiv2 .item_left {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.item_wrap .item_left img {
+  width: 70px;
+  height: 70px;
+  display: block;
+}
+
+.item_wrap .item_left .data {
+  margin-left: 20px;
+}
+
+.item_wrap .item_left .data .name {
+  font-weight: 600;
+}
+
+.item_wrap .item_left .data .distance {
+  color: #7f8b9b;
+  font-size: 14px;
+  margin-top: 3px;
+}
+
+.item_wrap .item_right .status {
+  position: relative;
+  color: #77818d;
+}
+
+.item_wrap .item_right .status:before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -12px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b3bbc8;
+}
+
+.item_wrap.offline .item_right .status {
+  color: #b3bbc8;
+}
+
+.item_wrap.online .item_right .status:before {
+  background: #7fc469;
+}
+
+#snackbar {
+  visibility: hidden; /* Hidden by default. Visible on click */
+  min-width: 250px; /* Set a default minimum width */
+  margin-left: -125px; /* Divide value of min-width by 2 */
+  background-color: #333; /* Black background color */
+  color: #fff; /* White text color */
+  text-align: center; /* Centered text */
+  border-radius: 2px; /* Rounded borders */
+  padding: 16px; /* Padding */
+  position: fixed; /* Sit on top of the screen */
+  z-index: 1; /* Add a z-index if needed */
+  left: 50%; /* Center the snackbar */
+  bottom: 30px; /* 30px from the bottom */
+}
+
+/* Show the snackbar when clicking on a button (class added with JavaScript) */
+#snackbar.show {
+  visibility: visible; /* Show the snackbar */
+  /* Add animation: Take 0.5 seconds to fade in and out the snackbar.
+  However, delay the fade out process for 2.5 seconds */
+  -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+  animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+/* Animations to fade the snackbar in and out */
+@-webkit-keyframes fadein {
+  from {
+    bottom: 0;
+    opacity: 0;
+  }
+  to {
+    bottom: 30px;
+    opacity: 1;
+  }
+}
+
+@keyframes fadein {
+  from {
+    bottom: 0;
+    opacity: 0;
+  }
+  to {
+    bottom: 30px;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes fadeout {
+  from {
+    bottom: 30px;
+    opacity: 1;
+  }
+  to {
+    bottom: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes fadeout {
+  from {
+    bottom: 30px;
+    opacity: 1;
+  }
+  to {
+    bottom: 0;
+    opacity: 0;
+  }
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-block;
+  border-top: 3px solid #FFF;
+  border-right: 3px solid transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+  border-color: #fff700;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+} 
+.yourClubInfo{
+padding: 0 0.5rem;
+text-align: right;
+display: flex;
+align-items: center;
+height: 75%;
+font-family: UltimateTeamCondensed,sans-serif;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: flex-end;
+align-items: flex-end;
+
+}
+
